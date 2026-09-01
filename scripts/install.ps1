@@ -21,6 +21,7 @@ if (-not $BinDir) {
   exit 1
 }
 
+
 # ── Normalize version ───────────────────────────────────────────
 if (-not $Version.StartsWith('v')) {
   $Version = "v$Version"

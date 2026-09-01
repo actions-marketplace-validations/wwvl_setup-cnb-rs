@@ -17,6 +17,7 @@ cnb_repo_slug="wwvo/cnb-rs/cnb-rs"
 github_endpoint="https://github.com"
 github_repo_slug="wwvo/cnb-rs"
 
+
 # ── Normalize version ───────────────────────────────────────────
 [[ "$version" == v* ]] || version="v${version}"
 
